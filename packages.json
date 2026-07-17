@@ -40138,5 +40138,21 @@
     "description": "Dead-simple, easy-to-use HTML generation macros.",
     "license": "BSD-3-Clause",
     "web": "https://docs.penguinite.dev/htmly/"
+  },
+  {
+    "name": "loom",
+    "url": "https://github.com/adamsjack711-ux/NimTui",
+    "method": "git",
+    "tags": [
+      "tui",
+      "terminal",
+      "ui",
+      "widgets",
+      "reactive",
+      "dsl"
+    ],
+    "description": "Reactive terminal UI framework — declarative macro DSL, signals, flex layout, zero dependencies",
+    "license": "MIT",
+    "web": "https://github.com/adamsjack711-ux/NimTui"
   }
 ]
